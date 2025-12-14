@@ -111,3 +111,15 @@ The application successfully meets all core objectives:
 2.  **Accept Booking (Create):** The `/add` route provides a form to create new hall bookings.
 3.  **Update/Delete Existing Booking (CRUD):** The list view provides **Edit** and **Delete** actions for existing entries.
 4.  **Technology Stack:** Built using React, Python (Django), DRF, and PostgreSQL, leveraging Django ORM for all database interactions.
+## 🎥 Loom Video Walkthrough
+
+A complete walkthrough of the project explaining:
+
+- Project structure
+- Backend implementation using Django REST Framework
+- REST API CRUD operations
+- React frontend execution
+- PostgreSQL data persistence
+
+📌 Watch the video here:
+👉 https://www.loom.com/share/ea928f3a007b431ba29c595a91a65f09
